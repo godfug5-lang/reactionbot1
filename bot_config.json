@@ -1,0 +1,55 @@
+{
+  "tokens": [
+    "8441256556:AAH0DCg8t0nPI-vRTbnh0TjYNY9hxfqaJ5g",
+    "8432424057:AAGkK68K1qozswXnlJl492A-YX-7DuxR8Uo",
+    "8432424057:AAEW2zmmd8N1CeaY0jCiOaI1OIUyOMM4YpM",
+    "8441256556:AAHMUjj8qfoCrRmCJaDwmJWeidldBEusLFQ"
+  ],
+  "channels": {
+    "-1002438866128": {
+      "channel_id": "-1002438866128",
+      "reaction_pool": [
+        "\ud83d\ude0e",
+        "\ud83d\ude49"
+      ],
+      "min_reactions": 2,
+      "max_reactions": 4,
+      "enabled": true,
+      "configured_by": 7020461098
+    },
+    "paidmet": {
+      "channel_id": "paidmet",
+      "reaction_pool": [
+        "\ud83d\udc4d",
+        "\u2764\ufe0f",
+        "\ud83d\udd25",
+        "\ud83e\udd70",
+        "\ud83e\udd29",
+        "\ud83c\udf89",
+        "\ud83d\udd4a\ufe0f",
+        "\ud83d\ude0d",
+        "\u26a1",
+        "\ud83c\udf53",
+        "\ud83c\udfc6",
+        "\ud83d\udc8b"
+      ],
+      "min_reactions": 2,
+      "max_reactions": 4,
+      "enabled": true,
+      "configured_by": null
+    },
+    "https://t.me/paidmet": {
+      "channel_id": "https://t.me/paidmet",
+      "reaction_pool": [
+        "\ud83d\udc4d",
+        "\ud83d\udd25",
+        "\ud83e\udd70"
+      ],
+      "min_reactions": 2,
+      "max_reactions": 4,
+      "enabled": true,
+      "configured_by": null
+    }
+  },
+  "admin_user_id": 7020461098
+}
